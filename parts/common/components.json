@@ -1039,7 +1039,7 @@
             "versionsV2": [
               {
                 "renovateTag": "name=moby-runc, os=ubuntu, release=22.04",
-                "latestVersion": "1.2.6-ubuntu22.04u1"
+                "latestVersion": "1.6.0-ubuntu22.04u1"
               }
             ]
           },
@@ -1047,7 +1047,7 @@
             "versionsV2": [
               {
                 "renovateTag": "name=moby-runc, os=ubuntu, release=24.04",
-                "latestVersion": "1.2.6-ubuntu24.04u1"
+                "latestVersion": "1.6.0-ubuntu24.04u1"
               }
             ]
           }
