@@ -1266,7 +1266,7 @@
             "versionsV2": [
               {
                 "renovateTag": "name=kubernetes-cri-tools, os=ubuntu, release=22.04",
-                "latestVersion": "1.32.0-ubuntu22.04u3"
+                "latestVersion": "1.38.0-ubuntu22.04u1"
               }
             ]
           },
